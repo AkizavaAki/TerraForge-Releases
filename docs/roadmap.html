@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roadmap | TerraForge VS Docs</title>
+  <meta name="description" content="Visual development timeline for TerraForge VS from Closed Beta 1-3 through Beta 4 (0.2.0-beta.4), planned Starter studio tools, Multi-Viewport Split, and Team Co-Op.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / <a href="index.html">Home</a> / Roadmap</div>
+        
+<div class="tag-row">
+  <span class="pill pill--emerald">Live Timeline</span>
+  <span class="pill pill--amber">Current: 0.2.0-beta.4 (Beta 4)</span>
+</div>
+<h1>Roadmap</h1>
+<p class="doc-lead">Where TerraForge VS has been, what ships in Beta 4 (<code>0.2.0-beta.4</code>), and what is honestly marked as planned next.</p>
+
+<div class="timeline">
+  <div class="timeline-item is-done">
+    <span class="pill pill--emerald">Completed &middot; Closed Beta 1-3</span>
+    <h3>Core Engine, Planning, Props &amp; Addon Foundations</h3>
+    <ul>
+      <li>2D/3D sculpting, Erosion, Glaciers, River Splines, Cave Studio, Roads &amp; Auto-Bridges</li>
+      <li>Visual Node Graph (heightmaps, masks, river masks, upscaling) &amp; Mega-World tiled engine</li>
+      <li>Planning overlay (<code>.tfplan.json</code>), Project Hub with autosaves &amp; crash recovery, 75 built-in models</li>
+      <li>Prospector 1:1 GPU path tracer, VoxelBridge 3D Studio (<code>.vox</code>, <code>.chisel</code>, 3D slice), Rivers mod flow sync</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item is-current">
+    <span class="pill pill--amber">Current Release &middot; Beta 4 (0.2.0-beta.4)</span>
+    <h3>Keyless Public Build &amp; Signed Addon Architecture</h3>
+    <ul>
+      <li>Keyless Public build via <code>TerraForge_VS_Setup.exe</code> (portable: <code>TerraForge_VS_Public_Bundle.zip</code>), per-user <code>%LOCALAPPDATA%\TerraForge VS</code></li>
+      <li>Separate signed official addons: <code>Prospector.tfaddon</code> and <code>VoxelBridge.tfaddon</code> + <code>approved_addons.json</code></li>
+      <li>Open zero-code <code>resource_pack</code> SDK (<code>textures/</code>, <code>schematics/</code>, <code>strata_presets/</code>, <code>marker_icons/</code>)</li>
+      <li><code>TerraForgeHeight.zip</code> (mod id <code>terraforgeheight</code>) with presets 256 to 2048 Y (above 1024 Y experimental, 32 GB+ RAM recommended)</li>
+      <li>Dev / Studio Starter ($5/mo) &amp; Full ($15/mo) with Early Access + opt-in local MCP bridge (<code>--enable-mcp</code>)</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item is-next">
+    <span class="pill pill--violet">Planned, coming to Starter</span>
+    <h3>Dev / Studio Automation Tools (Not Yet in Code)</h3>
+    <ul>
+      <li><strong>Interactive Web Atlas Exporter</strong> (Planned, coming to Starter)</li>
+      <li><strong>Batch Render Queue &amp; Headless CLI</strong> (Planned, coming to Starter)</li>
+      <li><strong>Server Balance Auditor</strong> (Planned, coming to Starter)</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item">
+    <span class="pill pill--sky">Planned &middot; Future Beta / Next Major</span>
+    <h3>Multi-Viewport Split &amp; AAA Spatial UI</h3>
+    <ul>
+      <li>Synchronized multi-viewport split mode (edit in 2D, 3D Ultra, and Node Graph side-by-side simultaneously)</li>
+      <li>Full AAA Spatial Floating UI refinement (matte obsidian glass panels, customizable docking, Zen preview mode)</li>
+      <li>Stability and streaming optimizations for heights above 1024 Y</li>
+    </ul>
+  </div>
+
+  <div class="timeline-item">
+    <span class="pill pill--cyan">Planned, coming to Starter</span>
+    <h3>Team Co-Op &amp; Community Showcase Hub</h3>
+    <ul>
+      <li><strong>Team Co-Op</strong> collaborative editing sessions for multi-builder Vintage Story servers (Planned, coming to Starter)</li>
+      <li>Deeper Theorem in-game live sync for seamless desktop-to-game iteration</li>
+      <li>Curated directory of community <code>.tfaddon</code> resource packs</li>
+    </ul>
+  </div>
+</div>
+
+<div class="callout callout--tip">
+  <span class="callout-title">Shape the Roadmap</span>
+  Features like Visual Markers &amp; Route Planning started directly from community feedback. Post suggestions and vote in the <code>#feature-requests</code> forum on <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a>.
+</div>
+
+        <nav class="pager" aria-label="Pagination"><a class="pager-link" href="dev-studio.html"><span class="pager-label">Previous</span><strong>Dev / Studio Early Access</strong></a><div></div></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

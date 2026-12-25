@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VoxelBridge 3D Studio | TerraForge VS Docs</title>
+  <meta name="description" content="Install VoxelBridge.tfaddon (separate official signed download) to convert 3D models, Minecraft schematics, .vox, and .chisel files into Vintage Story schematics.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / Official Addons / VoxelBridge</div>
+        
+<div class="tag-row">
+  <span class="pill pill--violet">Official Signed .tfaddon</span>
+  <span class="pill pill--sky">Auto Chisel 2-Inspired UX</span>
+  <span class="pill pill--emerald">Free Separate Download</span>
+</div>
+<h1>VoxelBridge 3D Studio</h1>
+<p class="doc-lead">VoxelBridge is an officially reviewed and signed <code>ui_module</code> addon distributed as a separate download: <code>VoxelBridge.tfaddon</code> (id <code>voxelbridge</code>). It converts 3D meshes, Minecraft builds, MagicaVoxel files, and images into Vintage Story schematics with 1:1 micro-voxel chisel fidelity.</p>
+
+<figure class="doc-figure">
+  <img src="assets/img/ui_voxelbridge.jpg" alt="VoxelBridge Studio converting a Baba Yaga hut GLB model into 1:1 chiseled blocks">
+  <figcaption>VoxelBridge Studio showing the Schematic Queue, 1:1 Chisel detail slider (x1 to x5 / 16x16x16), dimension rulers, and Model Colour matching.</figcaption>
+</figure>
+
+<h2 id="install">Installing <code>VoxelBridge.tfaddon</code></h2>
+<div class="callout callout--violet">
+  <span class="callout-title">Separate Download</span>
+  <code>VoxelBridge.tfaddon</code> (150 KB, 153,869 bytes) is <strong>not</strong> bundled inside <code>TerraForge_VS_Setup.exe</code> or <code>TerraForge_VS_Public_Bundle.zip</code>. Download it separately from <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">GitHub Releases</a> (ModDB page coming soon).
+</div>
+<ol>
+  <li>Open TerraForge VS and click the puzzle button next to the workspace tabs (Addons manager).</li>
+  <li>Click <strong>Install .tfaddon</strong> and select <code>VoxelBridge.tfaddon</code> (or drag-and-drop it onto the window).</li>
+  <li>Alternatively, use <strong>Open Addons Folder</strong> to place it in <code>addons\voxelbridge\</code> next to <code>TerraForge VS.exe</code> (or <code>%LOCALAPPDATA%\com.terraforge.vs\addons\voxelbridge\</code> if read-only), then restart.</li>
+  <li>Signed by ArtosKron and verified via <code>approved_addons.json</code>.</li>
+</ol>
+
+<h2 id="formats">Supported Input Formats</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Category</th><th>Formats</th><th>Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>3D Models</td><td><code>.obj + .mtl</code>, <code>.fbx</code>, <code>.glb</code>, <code>.gltf</code>, <code>.stl</code>, <code>.ply</code></td><td>Supports embedded materials, UV textures, and external texture folders.</td></tr>
+      <tr><td>Minecraft Schematics</td><td><code>.schem</code>, <code>.schematic</code>, <code>.litematic</code>, <code>.nbt</code></td><td>Dictionary-mapped to Vintage Story equivalents with unmapped-block inspector.</td></tr>
+      <tr><td>Voxel &amp; Chisel Files</td><td><code>.vox</code>, <code>.chisel</code></td><td>Import MagicaVoxel models and QP's Chisel Tools micro-voxel assets at 1/16 precision.</td></tr>
+      <tr><td>Image Panels</td><td>PNG / JPG / WebP</td><td>Convert artwork, emblems, or stained-glass designs directly into chiseled block panels.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="slice-materials">3D Slice Preview, Material Control &amp; Memory Estimator</h2>
+<ul>
+  <li><strong>Interactive X / Y / Z 3D Slice:</strong> Drag slice bounds along any axis to inspect hollow interiors, stair alignment, and internal block cores before exporting.</li>
+  <li><strong>CIEDE2000 Colour Matching:</strong> Averages model textures in linear light and ranks single blocks or two-block mixes against Vintage Story's measured block colours. Use <strong>Model Colour</strong> mode to restrict matching strictly to your chosen palette.</li>
+  <li><strong>Material List (Replace / Hide / Solo):</strong> Toggle visibility, isolate a single material, or swap materials across an entire imported mesh without rebuilding from scratch.</li>
+  <li><strong>Expected Load Estimator:</strong> Displays estimated block count, chisel piece count, and memory footprint before you run heavy high-detail conversions.</li>
+  <li><strong>Schematic Queue:</strong> Each queued 3D item keeps its own mesh, textures, rotation, and voxelizer settings. Batch-export the queue as a <code>.zip</code> or straight to your TerraForge Schematic Library.</li>
+</ul>
+
+<h2 id="trees">Vanilla-Choppable Living Trees &amp; Ground Wrap</h2>
+<div class="grid-2">
+  <div class="card card--violet">
+    <h3>Living Trees Mode</h3>
+    <p>When converting tree models or imported foliage packs, enable Living Trees so trunks and leaves export as real Vintage Story logs and foliage blocks rather than chiseled statues, keeping them choppable and seasonal in Survival.</p>
+  </div>
+  <div class="card card--public">
+    <h3>Ground Wrap &amp; Scatter Rules</h3>
+    <p>Once imported into TerraForge VS, <strong>Ground Wrap (Chisel Soil Blend)</strong> hugs roots and foundations against slopes so nothing floats, and <strong>Scatter Rules</strong> plant entire forests filtered by biome, slope, altitude, and moisture.</p>
+  </div>
+</div>
+
+<figure class="doc-figure">
+  <img src="assets/img/ingame_vs_02.jpg" alt="Baba Yaga hut model inside Vintage Story 1.22.7 swamp biome with ground wrapping and dead tree">
+  <figcaption>The exact Baba Yaga hut and dead tree converted through VoxelBridge Studio, placed on sculpted swamp terrain inside Vintage Story 1.22.7.</figcaption>
+</figure>
+
+        <nav class="pager" aria-label="Pagination"><a class="pager-link" href="prospector.html"><span class="pager-label">Previous</span><strong>Prospector GPU Path Tracer</strong></a><a class="pager-link pager-link--next" href="addon-sdk.html"><span class="pager-label">Next</span><strong>Open .tfaddon Modder SDK</strong></a></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

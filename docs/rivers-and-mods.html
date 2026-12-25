@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rivers Sync & Companion Mods | TerraForge VS Docs</title>
+  <meta name="description" content="Synchronize TerraForge maps with the Rivers mod, build in-game with Theorem v2.1.0, and clean up random vanilla puddles with No Surface Ponds.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / World Setup / Rivers &amp; Companion Mods</div>
+        
+<div class="tag-row">
+  <span class="pill pill--cyan">Rivers Mod Sync</span>
+  <span class="pill pill--sky">Theorem v2.1.0</span>
+  <span class="pill pill--emerald">No Surface Ponds v1.0.0</span>
+</div>
+<h1>Rivers Sync &amp; Companion Mods</h1>
+<p class="doc-lead">TerraForge VS integrates directly with the <strong>Rivers</strong> mod and pairs cleanly with two focused Vintage Story 1.22.7 companion mods: <strong>Theorem</strong> for in-game sculpting/chisel stamping and <strong>No Surface Ponds</strong> for clean custom meadows.</p>
+
+<h2 id="rivers">Rivers Mod Synchronization</h2>
+<p>When you export a <code>.tfg</code> map from TerraForge VS, channel 11 (<code>river_flow</code>) stores per-column unit flow direction vectors and distance to the nearest authored river channel.</p>
+<p>Inside Vintage Story, <code>TerraForgeLoader</code> includes the zero-dependency <code>TfgRiversCompat</code> bridge. When the <strong>Rivers</strong> mod (<code>modid: "rivers"</code>) is installed:</p>
+<ul>
+  <li><strong>No Overwritten Valleys:</strong> On chunks fully authored by your <code>.tfg</code> map, <code>TerraForgeLoader</code> automatically wraps and skips Rivers' procedural <code>Rivers.NewGenTerra</code> pass.</li>
+  <li><strong>Real Currents &amp; Banks:</strong> Authored flow vectors and distances are merged into chunk moddata (<code>flowVectors</code> and <code>riverDistance</code>), so players experience real downstream currents, gravel riverbanks, and boulders along the rivers you drew.</li>
+  <li><strong>Seamless Borders:</strong> Outside the bounds of your authored map, the Rivers mod continues to generate procedural rivers normally.</li>
+  <li><strong>Safe Fallback:</strong> TerraForgeLoader holds no hard assembly reference to Rivers. If Rivers is absent or updated, the loader starts normally without crashing.</li>
+</ul>
+<div class="callout callout--tip">
+  <span class="callout-title">Version Note</span>
+  Make sure your server runs the latest <code>TerraForgeLoader.zip</code> (bundled in <code>TerraForge_VS_Setup.exe</code>) to enable channel 11 river flow synchronization.
+</div>
+
+<h2 id="theorem">Theorem v2.1.0 (In-Game Companion Builder)</h2>
+<p><strong>Theorem</strong> (<code>modid: "theorem"</code>, Universal client+server mod) is an in-game Axiom and WorldEdit replacement built specifically for Vintage Story 1.22.7. It lets you fine-tune TerraForge maps and stamp chiseled buildings directly in game with atomic undo/redo.</p>
+
+<figure class="doc-figure">
+  <img src="assets/img/theorem_01.jpg" alt="Diagram showing Theorem symmetry mirror plane and 3D move gizmo">
+  <figcaption>Theorem combines 3D transform gizmos, mirror/rotational symmetry, and precision voxel stamping inside Vintage Story 1.22.7.</figcaption>
+</figure>
+
+<h3>Key Features in Theorem v2.1.0</h3>
+<ul>
+  <li><strong>Carve-Into-Block (<code>Alt+C</code>):</strong> Stamp schematics directly into existing blocks. Overlapping voxels replace only their sub-voxels while preserving the rest of the host block, including already-chiseled hosts. Unchiselable blocks (chests, stairs) are kept intact and counted in chat.</li>
+  <li><strong>Live Overlay Hologram (<code>Alt+H</code>):</strong> Preview real voxels in-world before placing. Color-coded outlines show <strong>green</strong> (carve), <strong>orange</strong> (replace), and <strong>red</strong> (blocked/in the way).</li>
+  <li><strong>1/16 Voxel Nudge:</strong> Fine-tune stamp alignment down to a single chisel micro-voxel along X, Y, and Z (up to 4 blocks in any direction), fully respecting active symmetry planes.</li>
+  <li><strong>Shared TerraForge Schematic Library:</strong> Reads read-only <code>TerraForge...</code> categories directly from <code>Documents\TerraForgeVS\schematics</code> (or a custom path set in <code>ModConfig/Theorem_server.json</code>).</li>
+  <li><strong>9 Builder Capabilities &amp; Symmetry:</strong> Toggle NoClip, AngelPlacement, FastPlace, Bulldozer, InfiniteReach, ReplaceMode, TinkerMode, NoUpdates, and ForcePlace, plus Mirror X/Z/XZ and 4-way Rotational symmetry.</li>
+  <li><strong>Chisel Optimizer (<code>/th opt</code>):</strong> Inspect and optimize heavy chiseled builds on client chunks.</li>
+</ul>
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Hotkey (Single Stamp Armed)</th><th>Action</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>Alt + Arrow Keys</code></td><td>Nudge stamp 1/16 block along X / Z</td></tr>
+      <tr><td><code>Alt + PageUp / PageDown</code></td><td>Nudge stamp 1/16 block along Y</td></tr>
+      <tr><td><code>Alt + Home</code></td><td>Reset nudge offset to zero</td></tr>
+      <tr><td><code>Alt + C</code></td><td>Toggle Carve-Into-Block mode</td></tr>
+      <tr><td><code>Alt + H</code></td><td>Toggle see-through Overlay Hologram</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="puddles">No Surface Ponds (Reduced Puddles Mod)</h2>
+<p>Vanilla Vintage Story's <code>GenPonds</code> pass scatters random small water puddles across flat plains, terraces, and custom meadows. On a hand-sculpted TerraForge map, those puddles often break clean sightlines and roads.</p>
+<p><strong>No Surface Ponds</strong> (<code>modid: "nosurfaceponds"</code>, v1.0.0) is a lightweight <strong>server-side only</strong> QoL mod (players do not need to install it) that gives server owners exact control over pond and rivulet generation:</p>
+<ul>
+  <li>Tune pond spawn chance from <code>0%</code> (completely clean) to <code>100%</code> (vanilla).</li>
+  <li>Restrict puddle removal to specific Y-height ranges (for example keep highland marshes while drying coastal plains).</li>
+  <li>Adjust or keep <code>WaterRivuletChancePercent</code> independently.</li>
+  <li>Change settings live in game using the <code>/ponds</code> command.</li>
+</ul>
+
+<div class="code-block">
+  <div class="code-header"><span>ModConfig/nosurfaceponds.json (example: 20% puddles)</span><button class="copy-btn" type="button">Copy</button></div>
+  <pre>{
+  "PondChancePercent": 20.0,
+  "MinPondY": 0,
+  "MaxPondY": 512,
+  "WaterRivuletChancePercent": 100.0,
+  "LogStatsOnShutdown": true
+}</pre>
+</div>
+
+        <nav class="pager" aria-label="Pagination"><a class="pager-link" href="world-height.html"><span class="pager-label">Previous</span><strong>World Height (256-2048 Y)</strong></a><a class="pager-link pager-link--next" href="prospector.html"><span class="pager-label">Next</span><strong>Prospector GPU Path Tracer</strong></a></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

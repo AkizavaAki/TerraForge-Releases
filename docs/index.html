@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | TerraForge VS Docs</title>
+  <meta name="description" content="Official documentation for TerraForge VS 0.2.0-beta.4 (Beta 4), the offline Windows 3D world generator, GPU path tracer, and voxel studio for Vintage Story 1.22.7.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / Home</div>
+        
+<section class="hero-card">
+  <img class="hero-bg" src="assets/img/hero_main.jpg" alt="Ember Crown caldera rendered in Prospector GPU path tracer">
+  <div class="hero-overlay"></div>
+  <div class="hero-inner">
+    <div class="hero-brand-row">
+      <img class="hero-logo" src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span class="hero-kicker">Beta 4 (0.2.0-beta.4) &middot; Vintage Story 1.22.7</span>
+    </div>
+    <h1>TerraForge VS</h1>
+    <p>Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and skylight caves, convert 3D models into chiseled blocks, and render 1:1 GPU path-traced vistas before you step in game.</p>
+    <div class="cta-row">
+      <a class="btn btn--primary" href="getting-started.html">Get Started</a>
+      <a class="btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download Public Free</a>
+      <a class="btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Join Discord</a>
+    </div>
+  </div>
+</section>
+
+<h2 id="public-vs-dev">Public Free vs. Dev / Studio Early Access</h2>
+<p>TerraForge VS keeps its core editor and official signed addons free forever. Optional Dev / Studio tiers on Ko-fi and Patreon support ongoing solo development.</p>
+
+<div class="grid-3">
+  <div class="card card--public">
+    <span class="pill pill--emerald" style="margin-bottom:10px;">Public &middot; Free Forever</span>
+    <h3>No Key, No Registration</h3>
+    <p>Download <code>TerraForge_VS_Setup.exe</code> (or <code>TerraForge_VS_Public_Bundle.zip</code>) with zero account and zero license key.</p>
+    <ul>
+      <li>Full core editor (<code>TerraForge VS.exe</code>) + <code>TerraForgeLoader.zip</code> + <code>TerraForgeHeight.zip</code></li>
+      <li>2D/3D sculpting, Erosion, Glaciers, Caves, Roads &amp; Auto-Bridges, Node Graph</li>
+      <li>75 built-in models in 93 variants; up to 1,000,000 scattered schematics per map or Mega-World tile</li>
+      <li>Ultra 3D performance (RTX 3070, 1920x1032, 193,772 schematics, whole map in view): <strong>over 150 FPS</strong> (up from 8.6 FPS)</li>
+      <li>Official signed addons (separate downloads): <code>Prospector.tfaddon</code> &amp; <code>VoxelBridge.tfaddon</code></li>
+    </ul>
+  </div>
+  <div class="card card--studio">
+    <span class="pill pill--amber" style="margin-bottom:10px;">Dev / Studio Starter &middot; $5/mo</span>
+    <h3>Early Access &amp; Automation</h3>
+    <p>Key bound to one PC (<code>TF-REQ-...</code>). Early closed-beta testers get free lifetime <strong>OG / Founder</strong> keys.</p>
+    <ul>
+      <li><strong>Available today:</strong> Early Access builds (2 to 4 weeks early)</li>
+      <li><strong>Available today:</strong> AI / MCP Automation Bridge (Dev build only, port closed unless started with <code>--enable-mcp</code>)</li>
+      <li><strong>Planned, coming to Starter:</strong> Interactive Web Atlas Exporter</li>
+      <li><strong>Planned, coming to Starter:</strong> Batch Render Queue &amp; Headless CLI</li>
+      <li><strong>Planned, coming to Starter:</strong> Server Balance Auditor &amp; Team Co-Op</li>
+    </ul>
+  </div>
+  <div class="card card--violet">
+    <span class="pill pill--violet" style="margin-bottom:10px;">Dev / Studio Full &middot; $15/mo</span>
+    <h3>Direct 1-on-1 Studio Support</h3>
+    <p>Everything in Starter plus direct collaboration with ArtosKron for your project or server.</p>
+    <ul>
+      <li>Everything in <strong>Dev / Studio Starter ($5/mo)</strong></li>
+      <li>Direct personal 1-on-1 support from ArtosKron</li>
+      <li>Custom tailored features or solutions developed personally for your project or server</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="quick-start">60-Second Quick Start</h2>
+<div class="grid-3">
+  <div class="card">
+    <span class="step-num">1</span>
+    <h3>Run Public Setup</h3>
+    <p>Run <code>TerraForge_VS_Setup.exe</code>. It installs to <code>%LOCALAPPDATA%\TerraForge VS</code> (per user, no admin rights), creates an empty <code>addons</code> folder, and offers both <code>TerraForgeLoader.zip</code> and <code>TerraForgeHeight.zip</code> (both ticked, auto-detected <code>%APPDATA%\VintagestoryData\Mods</code> with Browse).</p>
+  </div>
+  <div class="card">
+    <span class="step-num">2</span>
+    <h3>Build &amp; Export <code>.tfg</code></h3>
+    <p>Sculpt terrain, draw rivers, place models from the 75-item library, and click <strong>Build &amp; Export</strong>. Your map writes to <code>ModConfig\terraforge\</code> automatically.</p>
+  </div>
+  <div class="card">
+    <span class="step-num">3</span>
+    <h3>Play in Vintage Story</h3>
+    <p>Launch Vintage Story 1.22.7, create a <strong>new Standard world</strong> matching your map height (256 to 2048 Y presets; above 1024 Y experimental), and explore your world as chunks generate.</p>
+  </div>
+</div>
+
+<div class="callout callout--amber">
+  <span class="callout-title">Zero Bundled Game Assets &amp; Separate Addons</span>
+  TerraForge VS never copies, embeds, or redistributes Vintage Story textures or models. Official addons (<code>Prospector.tfaddon</code> and <code>VoxelBridge.tfaddon</code>) are separate downloads and are <strong>not</strong> inside <code>TerraForge_VS_Setup.exe</code> or <code>TerraForge_VS_Public_Bundle.zip</code>.
+</div>
+
+<h2 id="compare">Render vs. In-Game Comparison</h2>
+<p>Drag the amber slider left and right to compare TerraForge VS renders against real Vintage Story 1.22.7 screenshots taken inside the game. Note how the game adds its own dynamic grass, trees, and lighting on top of the exact terrain and chiseled landmarks.</p>
+
+<div class="showcase-box compare-widget">
+  <div class="showcase-bar">
+    <div class="showcase-tabs">
+      <button type="button" class="sw-btn compare-scene-btn active"
+        data-before="assets/img/compare_hut_render.jpg"
+        data-after="assets/img/compare_hut_ingame.jpg"
+        data-before-label="Prospector 1:1 GPU"
+        data-after-label="In-Game VS 1.22.7"
+        data-caption="Baba Yaga hut in the dead swamp: Prospector 1:1 GPU path tracer (left) vs. real Vintage Story 1.22.7 (right).">Swamp Hut (Prospector)</button>
+      <button type="button" class="sw-btn compare-scene-btn"
+        data-before="assets/img/compare_viaduct_render.jpg"
+        data-after="assets/img/compare_viaduct_ingame.jpg"
+        data-before-label="TerraForge Ultra 3D"
+        data-after-label="In-Game VS 1.22.7"
+        data-caption="Automatic Gorge Viaduct: TerraForge Ultra 3D viewport (left) vs. real Vintage Story 1.22.7 (right).">Gorge Viaduct (Ultra 3D)</button>
+    </div>
+    <span class="sw-hint">Drag slider &larr; &rarr;</span>
+  </div>
+  <div class="compare-stage">
+    <img class="compare-img-after" src="assets/img/compare_hut_ingame.jpg" alt="Real Vintage Story 1.22.7 in-game view">
+    <div class="compare-before-wrap">
+      <img class="compare-img-before" src="assets/img/compare_hut_render.jpg" alt="TerraForge VS render view">
+    </div>
+    <span class="compare-label compare-label--left">Prospector 1:1 GPU</span>
+    <span class="compare-label compare-label--right">In-Game VS 1.22.7</span>
+    <div class="compare-divider"><div class="compare-knob">&harr;</div></div>
+    <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare editor render and Vintage Story in-game screenshot">
+  </div>
+  <div class="season-caption">Baba Yaga hut in the dead swamp: Prospector 1:1 GPU path tracer (left) vs. real Vintage Story 1.22.7 (right).</div>
+</div>
+
+<h2 id="seasons">Interactive 4-Season Preview</h2>
+<p>Switch seasons at the exact same camera angle to see Vintage Story foliage, grass, snow, and frozen lake transitions rendered inside TerraForge VS.</p>
+
+<div class="showcase-box season-widget">
+  <div class="showcase-bar">
+    <div class="showcase-tabs">
+      <button type="button" class="sw-btn sw-btn--spring season-btn active" data-season="spring" data-caption="Spring: fresh green canopies, thawed lake water, and snow clinging to high alpine peaks.">Spring</button>
+      <button type="button" class="sw-btn sw-btn--summer season-btn" data-season="summer" data-caption="Summer: deep lush forest cover and warm sunlit cliffs across the valley.">Summer</button>
+      <button type="button" class="sw-btn sw-btn--autumn season-btn" data-season="autumn" data-caption="Autumn: amber and rust broadleaf foliage fading into evergreens along the ridge.">Autumn</button>
+      <button type="button" class="sw-btn sw-btn--winter season-btn" data-season="winter" data-caption="Winter: snow accumulation across slopes and a frozen valley lake beneath the waterfall.">Winter</button>
+    </div>
+    <button type="button" class="sw-btn season-auto-btn">Auto Cycle</button>
+  </div>
+  <div class="season-stage">
+    <img class="active" data-season="spring" src="assets/img/season_spring.jpg" alt="Spring season render of mountain waterfall valley">
+    <img data-season="summer" src="assets/img/season_summer.jpg" alt="Summer season render of mountain waterfall valley">
+    <img data-season="autumn" src="assets/img/season_autumn.jpg" alt="Autumn season render of mountain waterfall valley">
+    <img data-season="winter" src="assets/img/season_winter.jpg" alt="Winter season render of mountain waterfall valley">
+  </div>
+  <div class="season-caption">Spring: fresh green canopies, thawed lake water, and snow clinging to high alpine peaks.</div>
+</div>
+
+<h2 id="gallery">Curated Render &amp; Workspace Gallery</h2>
+<p>Click any image to zoom in. All landscape renders below were captured directly from TerraForge VS with real Vintage Story 1.22.7 block textures and lighting.</p>
+
+<div class="gallery-grid">
+  <figure class="gallery-card">
+    <img src="assets/img/iso_01.jpg" alt="Mount Serpenthead alpine ridges with 3D rock strata">
+    <figcaption>Mount Serpenthead: Prospector 1:1 GPU path-traced isometric render showing folded 3D rock strata and alpine lakes.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_02.jpg" alt="Canyon Gateway braided river and layered desert cliffs">
+    <figcaption>Canyon Gateway: Hand-carved desert canyon feeding a braided river valley and coastal bay.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_03.jpg" alt="Observatory of Still Water ring island">
+    <figcaption>Observatory of Still Water: Ring island biome with dense conifer forest and integrated landmark placement.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_04.jpg" alt="Shipwreck landmark half-buried in desert sand dunes">
+    <figcaption>Ship in the Sand: Built-in landmark integrated cleanly into sculpted desert dunes.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_05.jpg" alt="Rock-cut sandstone temple facade in desert canyon wall">
+    <figcaption>Rock-Cut Temple: High-detail sandstone architecture carved directly into cliffside terrain.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_06.jpg" alt="Serpent Spine 3D geological strata diorama slab">
+    <figcaption>Serpent Spine Slab: Isometric cross-section showing deep underground rock layers beneath surface forests.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/ui_workspace.jpg" alt="TerraForge VS 3D Ultra workspace with Mountain brush and Ultra Studio panel">
+    <figcaption>Main Workspace: Real-time 3D Ultra preview with floating Mountain brush inspector and lighting studio.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/ingame_vs_01.jpg" alt="Automatic stone viaduct crossing a limestone gorge inside Vintage Story 1.22.7">
+    <figcaption>In-Game (Vintage Story 1.22.7): Automatic gorge viaduct generated by TerraForge Road Splines.</figcaption>
+  </figure>
+</div>
+
+        <nav class="pager" aria-label="Pagination"><div></div><a class="pager-link pager-link--next" href="getting-started.html"><span class="pager-label">Next</span><strong>Getting Started</strong></a></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

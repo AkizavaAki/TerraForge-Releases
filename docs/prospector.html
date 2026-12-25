@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prospector GPU Path Tracer | TerraForge VS Docs</title>
+  <meta name="description" content="Install Prospector.tfaddon (separate official signed download) and render Vintage Story worlds 1:1 on the GPU.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / Official Addons / Prospector</div>
+        
+<div class="tag-row">
+  <span class="pill pill--amber">Official Signed .tfaddon</span>
+  <span class="pill pill--sky">Rust + wgpu (DX12 / Vulkan)</span>
+  <span class="pill pill--emerald">Free Separate Download</span>
+</div>
+<h1>Prospector GPU Path Tracer</h1>
+<p class="doc-lead">Prospector is an officially reviewed and signed <code>sidecar_engine</code> addon distributed as a separate download: <code>Prospector.tfaddon</code> (id <code>prospector</code>). It draws selected chunks block for block with zero terrain simplification, using the textures, block shapes, chiseled voxels, and lighting rules from your own Vintage Story install.</p>
+
+<figure class="doc-figure">
+  <img src="assets/img/ui_prospector.jpg" alt="Prospector GPU Path Tracer studio workspace inside TerraForge VS">
+  <figcaption>Prospector workspace inside TerraForge VS showing live sample accumulation (SPP/s), camera controls, and the full Vintage Story forest scene.</figcaption>
+</figure>
+
+<h2 id="install">Installing <code>Prospector.tfaddon</code></h2>
+<div class="callout callout--amber">
+  <span class="callout-title">Separate Download</span>
+  <code>Prospector.tfaddon</code> (4.8 MB, 5,017,262 bytes) is <strong>not</strong> bundled inside <code>TerraForge_VS_Setup.exe</code> or <code>TerraForge_VS_Public_Bundle.zip</code>. Download it separately from <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">GitHub Releases</a> (ModDB page coming soon).
+</div>
+<ol>
+  <li>Open TerraForge VS and click the puzzle button next to the workspace tabs (Addons manager).</li>
+  <li>Click <strong>Install .tfaddon</strong> and select <code>Prospector.tfaddon</code> (or drag-and-drop it onto the window).</li>
+  <li>Alternatively, copy it manually into <code>addons\prospector\</code> next to <code>TerraForge VS.exe</code> (or <code>%LOCALAPPDATA%\com.terraforge.vs\addons\prospector\</code> if read-only) using <strong>Open Addons Folder</strong>, then restart TerraForge VS.</li>
+  <li>Because <code>Prospector.tfaddon</code> is officially signed by ArtosKron and listed in <code>approved_addons.json</code>, it loads immediately after verification.</li>
+</ol>
+
+<h2 id="features">Core Rendering Features</h2>
+<div class="grid-2">
+  <div class="card card--studio">
+    <h3>1:1 Scene Sources</h3>
+    <ul>
+      <li>Render directly from your open TerraForge world</li>
+      <li>Or load chunks read-only from any Vintage Story 1.22 <code>.vcdbs</code> save</li>
+      <li>Accurate soil, ground-wrap, flora, plant patches, trees, lamps, and chiseled blocks</li>
+      <li>SAH BVH acceleration for fast ray traversal on DX12 and Vulkan</li>
+    </ul>
+  </div>
+  <div class="card card--sky">
+    <h3>Isometric &amp; Perspective Cameras</h3>
+    <ul>
+      <li>Perspective, Orthographic, and one-click <strong>Isometric View of the Scene</strong></li>
+      <li>Paste Vintage Story <code>/tp x y z</code> coordinates plus yaw/pitch directly</li>
+      <li>Physical Depth of Field with click-to-focus in the preview</li>
+      <li>Region Render box to test-render a small patch before committing to 4K</li>
+    </ul>
+  </div>
+</div>
+
+<h2 id="lighting">Weather, Fog, Clouds, HDRI &amp; Seasons</h2>
+<ul>
+  <li><strong>Fly-Through Clouds &amp; Fog:</strong> Volumetric clouds you can fly right through, tuned with altitude fog and soft scattering for crisp alpine mood or deep swamp mist.</li>
+  <li><strong>HDRI Sky Maps:</strong> Load any equirectangular <code>.hdr</code>, PNG, or JPG sky panorama under <strong>Lighting &amp; Sky</strong>. Rotate the dome and enable <strong>Sun of the sky map</strong> for automatic sun extraction and matching shadows.</li>
+  <li><strong>12-Month Season Control:</strong> Pick any month from January to December to preview Vintage Story grass, foliage, ice, and snow coverage at the locked camera angle.</li>
+  <li><strong>Sun &amp; Lamp Tuning:</strong> Control time of day, azimuth, altitude, sun intensity, shadow softness, and sky light independently when not driven by an HDRI map.</li>
+</ul>
+
+<h2 id="camera-materials">Custom Materials, Denoiser &amp; Scene Files</h2>
+<ul>
+  <li><strong>Materials Tab:</strong> Override per-block surface roughness, reflectivity, gloss, and emissive glow for any Vintage Story block code.</li>
+  <li><strong>GPU Denoiser &amp; Post-Process:</strong> Built-in denoising pass cleans up low-sample previews quickly, paired with tone mapping and exposure controls.</li>
+  <li><strong>Scene Persistence (<code>.prospector.json</code>):</strong> Save your chunk selection, camera angle, HDRI path, weather, and material overrides so you can return later and re-render identical framings.</li>
+  <li><strong>Chunk Map Selector:</strong> Select 16x16, 32x32, or larger chunk windows with live memory estimation before launching the GPU build.</li>
+</ul>
+
+<div class="showcase-box season-widget">
+  <div class="showcase-bar">
+    <div class="showcase-tabs">
+      <button type="button" class="sw-btn sw-btn--spring season-btn active" data-season="spring" data-caption="Spring: locked camera angle showing fresh spring foliage and thawed river.">Spring</button>
+      <button type="button" class="sw-btn sw-btn--summer season-btn" data-season="summer" data-caption="Summer: locked camera angle showing lush dense summer canopy.">Summer</button>
+      <button type="button" class="sw-btn sw-btn--autumn season-btn" data-season="autumn" data-caption="Autumn: locked camera angle showing golden and rust broadleaf colors.">Autumn</button>
+      <button type="button" class="sw-btn sw-btn--winter season-btn" data-season="winter" data-caption="Winter: locked camera angle showing snow cover and frozen valley lake.">Winter</button>
+    </div>
+    <button type="button" class="sw-btn season-auto-btn">Auto Cycle</button>
+  </div>
+  <div class="season-stage">
+    <img class="active" data-season="spring" src="assets/img/season_spring.jpg" alt="Spring season render at locked camera">
+    <img data-season="summer" src="assets/img/season_summer.jpg" alt="Summer season render at locked camera">
+    <img data-season="autumn" src="assets/img/season_autumn.jpg" alt="Autumn season render at locked camera">
+    <img data-season="winter" src="assets/img/season_winter.jpg" alt="Winter season render at locked camera">
+  </div>
+  <div class="season-caption">Spring: locked camera angle showing fresh spring foliage and thawed river.</div>
+</div>
+
+<h2 id="examples">Isometric Output Examples</h2>
+<div class="gallery-grid">
+  <figure class="gallery-card">
+    <img src="assets/img/hero_main.jpg" alt="Ember Crown caldera isometric render">
+    <figcaption>Ember Crown Caldera: Isometric GPU path-traced shot with atmospheric rays and deep shadow contrast.</figcaption>
+  </figure>
+  <figure class="gallery-card">
+    <img src="assets/img/iso_06.jpg" alt="Serpent Spine strata cross-section slab">
+    <figcaption>Cut-out Diorama Mode: Clean isolated geological slab exposing 3D rock strata beneath mountain forests.</figcaption>
+  </figure>
+</div>
+
+        <nav class="pager" aria-label="Pagination"><a class="pager-link" href="rivers-and-mods.html"><span class="pager-label">Previous</span><strong>Rivers & Companion Mods</strong></a><a class="pager-link pager-link--next" href="voxelbridge.html"><span class="pager-label">Next</span><strong>VoxelBridge 3D Studio</strong></a></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Height (256-2048 Y) | TerraForge VS Docs</title>
+  <meta name="description" content="Configure tall Vintage Story 1.22.7 worlds (presets 256 to 2048 Y) using TerraForgeHeight.zip, Create World paste steps, and serverconfig.json.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <button class="mobile-nav-btn" id="mobile-nav-btn" aria-label="Toggle navigation">&#9776;</button>
+    <a class="brand" href="index.html">
+      <img src="assets/img/logo.png" alt="TerraForge VS logo">
+      <span>TerraForge VS Docs</span>
+    </a>
+    <span class="version-badge">Beta 4</span>
+    <div class="search-wrap">
+      <div class="search-input-row">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input id="doc-search" type="search" placeholder="Search documentation..." autocomplete="off" aria-label="Search documentation">
+        <span class="search-kbd">Ctrl+K</span>
+      </div>
+      <div class="search-results" id="search-results" role="listbox"></div>
+    </div>
+    <div class="header-links">
+      <a class="hdr-btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener"><span class="hdr-btn-label-hide">Discord</span></a>
+      <a class="hdr-btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases" target="_blank" rel="noopener">GitHub</a>
+      <a class="hdr-btn hdr-btn--amber" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download</a>
+    </div>
+  </header>
+
+  <div class="doc-shell">
+    
+<aside class="sidebar" aria-label="Documentation Navigation">
+  <div class="nav-group">
+    <div class="nav-group-label">Overview</div>
+    <a class="nav-link" href="index.html"><span>Home</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="getting-started.html"><span>Getting Started</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+    <a class="nav-link" href="roadmap.html"><span>Roadmap</span><span class="nav-dot" style="background:#64748b"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">World Creation &amp; Game Setup</div>
+    <a class="nav-link" href="world-height.html"><span>World Height (256-2048 Y)</span><span class="nav-dot" style="background:#22d3ee"></span></a>
+    <a class="nav-link" href="rivers-and-mods.html"><span>Rivers &amp; Companion Mods</span><span class="nav-dot" style="background:#22c55e"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Official Addons</div>
+    <a class="nav-link" href="prospector.html"><span>Prospector Path Tracer</span><span class="nav-dot" style="background:#f59e0b"></span></a>
+    <a class="nav-link" href="voxelbridge.html"><span>VoxelBridge 3D Studio</span><span class="nav-dot" style="background:#a855f7"></span></a>
+    <a class="nav-link" href="addon-sdk.html"><span>Open .tfaddon Modder SDK</span><span class="nav-dot" style="background:#38bdf8"></span></a>
+  </div>
+  <div class="nav-group">
+    <div class="nav-group-label">Early Access</div>
+    <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
+  </div>
+  <div class="sidebar-footer">
+    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Target Game:</strong> Vintage Story 1.22.7<br>
+    <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
+    <strong>Privacy:</strong> Offline-first, zero telemetry
+  </div>
+</aside>
+<div class="sidebar-backdrop" id="sidebar-backdrop"></div>
+
+    <main class="doc-main">
+      <article class="doc-content">
+        <div class="doc-breadcrumb">Docs / <a href="index.html">Home</a> / World Height</div>
+        
+<div class="tag-row">
+  <span class="pill pill--cyan">256 to 2048 Y Presets</span>
+  <span class="pill pill--amber">Above 1024 Y: Experimental (32 GB+ RAM)</span>
+  <span class="pill pill--sky">Universal (Client + Server)</span>
+</div>
+<h1>World Height (TerraForgeHeight, 256 to 2048 Y)</h1>
+<p class="doc-lead"><code>TerraForgeHeight.zip</code> (mod id <code>terraforgeheight</code>) replaces the older <code>TerraForgeHeight1024.zip</code> and still opens existing 1024 Y worlds. It offers height presets <strong>256, 320, 384, 512, 640, 768, 1024, 1280, 1536, and 2048</strong> while keeping altitude climate and sea level properly calibrated.</p>
+
+<h2 id="why-mod">Why You Need TerraForgeHeight</h2>
+<p>Raising <code>MapSizeY</code> alone makes mountains freeze too early and desyncs client-side climate lookups. <code>TerraForgeHeight.zip</code> handles three problems automatically:</p>
+<ul>
+  <li><strong>World Height Slider Unlock:</strong> Extends the <code>Create World -&gt; Customize</code> slider past 512 blocks up to <code>SliderMaxHeight</code> (max 2048).</li>
+  <li><strong>Altitude Climate Scaling:</strong> Scales the temperature lapse rate and rainfall gain by <code>ClimateReferenceHeight / MapSizeY</code> (default reference 256) on worlds taller than 512 blocks, so tall alpine ranges keep realistic snowlines instead of turning into ice slabs.</li>
+  <li><strong>Sea Level Sync &amp; Status:</strong> Syncs <code>Climate.Sealevel</code> with the world sea level on both server and client, and provides the <code>/tfh status</code> diagnostic command.</li>
+</ul>
+
+<div class="callout callout--warn">
+  <span class="callout-title">Required on Both Sides</span>
+  <code>TerraForgeHeight.zip</code> is a <strong>Universal</strong> mod. On multiplayer servers using worlds taller than 512 blocks, install it on both the server and every player's client.
+</div>
+
+<h2 id="copy-paste">Exact Create New World Steps (Copy/Paste)</h2>
+<p>Vintage Story only executes C# mod code after a world starts loading, not on the initial main menu launch. On a fresh game launch, the world height slider may still show 512 as its maximum. Use the built-in clipboard paste workflow in <code>Create New World -&gt; Customize</code>:</p>
+<ol>
+  <li>Copy one of the JSON snippets below to your clipboard.</li>
+  <li>In Vintage Story, open <strong>Singleplayer -&gt; Create New World</strong>.</li>
+  <li>Click <strong>Customize</strong>.</li>
+  <li>Press <strong>Ctrl+V</strong> anywhere on the Customize screen. Vintage Story imports the playstyle and exact <code>worldHeight</code> immediately.</li>
+  <li>Verify the world height readout matches your exported <code>.tfg</code> map, then click <strong>Create World</strong>.</li>
+</ol>
+
+<h3>1024 Y (Recommended Tall World)</h3>
+<div class="code-block">
+  <div class="code-header"><span>Clipboard JSON &middot; 1024 blocks (32 vertical chunks)</span><button class="copy-btn" type="button">Copy</button></div>
+  <pre>{"playstyle":"surviveandbuild","worldHeight":1024}</pre>
+</div>
+
+<h3>2048 Y (Experimental - High RAM, 32 GB+ recommended)</h3>
+<div class="code-block">
+  <div class="code-header"><span>Clipboard JSON &middot; 2048 blocks (64 vertical chunks, Experimental - High RAM)</span><button class="copy-btn" type="button">Copy</button></div>
+  <pre>{"playstyle":"surviveandbuild","worldHeight":2048}</pre>
+</div>
+
+<div class="callout callout--amber">
+  <span class="callout-title">Tip: After Loading One World</span>
+  With <code>KeepSliderUnlockInMainMenu: true</code> (default), returning to the main menu during the same game session keeps the extended slider unlocked automatically for future worlds.
+</div>
+
+<h2 id="serverconfig">Dedicated Server: <code>serverconfig.json</code></h2>
+<p>Dedicated servers read the world height from <code>MapSizeY</code> inside <code>serverconfig.json</code> before creating the save. Edit it <strong>before</strong> starting the server for the first time with a new world:</p>
+<div class="code-block">
+  <div class="code-header"><span>serverconfig.json (excerpt)</span><button class="copy-btn" type="button">Copy</button></div>
+  <pre>{
+  "WorldConfig": {
+    "PlayStyle": "surviveandbuild",
+    "WorldName": "TerraForge Realm",
+    "MapSizeX": 4096,
+    "MapSizeY": 1024,
+    "MapSizeZ": 4096
+  }
+}</pre>
+</div>
+<p>For heights above 1024 (1280, 1536, or 2048), set <code>"MapSizeY"</code> accordingly (<strong>Experimental - High RAM, 32 GB+ recommended</strong>). Vintage Story's server only clamps <code>MapSizeY</code> at 16384.</p>
+
+<h2 id="config">Configuration: <code>ModConfig/terraforgeheight.json</code></h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Setting</th><th>Default</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>UnlockWorldHeightSlider</code></td><td><code>true</code></td><td>Extends the Create World height slider past 512 for every playstyle.</td></tr>
+      <tr><td><code>SliderMaxHeight</code></td><td><code>1024</code></td><td>Maximum slider value (range <code>512</code> to <code>2048</code>; above 1024 Y is Experimental - High RAM, 32 GB+ recommended).</td></tr>
+      <tr><td><code>KeepSliderUnlockInMainMenu</code></td><td><code>true</code></td><td>Keeps the slider patch active when returning to the main menu in the same session.</td></tr>
+      <tr><td><code>ScaleAltitudeClimate</code></td><td><code>true</code></td><td>Scales altitude temperature lapse and rainfall gain proportionally to <code>MapSizeY</code>.</td></tr>
+      <tr><td><code>ClimateReferenceHeight</code></td><td><code>256</code></td><td>Vanilla reference world height for climate curves.</td></tr>
+      <tr><td><code>ScaleClimateAboveHeight</code></td><td><code>512</code></td><td>Climate scaling only triggers above this height; vanilla 256-512 worlds remain untouched.</td></tr>
+      <tr><td><code>SyncClimateSeaLevel</code></td><td><code>true</code></td><td>Copies world sea level into <code>Climate.Sealevel</code> on both server and client for tall worlds.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="verify">Supported Presets &amp; Vertical Chunks</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr><th>Preset (Y)</th><th>Vertical Chunks (32 bl)</th><th>Tier / Notes</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>256, 320, 384, 512</td><td>8, 10, 12, 16</td><td>Standard vanilla range (no height mod needed)</td></tr>
+      <tr><td>640, 768, 1024</td><td>20, 24, 32</td><td>Recommended tall worlds (<code>TerraForgeHeight.zip</code>; old 1024 saves open seamlessly)</td></tr>
+      <tr><td>1280, 1536, 2048</td><td>40, 48, 64</td><td><strong>Experimental - High RAM (32 GB+ recommended)</strong>. 2048 Y verified end-to-end from New Project through export/import on a real Vintage Story 1.22.7 server.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>Run <code>/tfh status</code> in-game to confirm live <code>MapSizeY</code>, vertical chunk count, synced sea level, climate scale multiplier, and active Harmony patches.</p>
+
+        <nav class="pager" aria-label="Pagination"><a class="pager-link" href="getting-started.html"><span class="pager-label">Previous</span><strong>Getting Started</strong></a><a class="pager-link pager-link--next" href="rivers-and-mods.html"><span class="pager-label">Next</span><strong>Rivers & Companion Mods</strong></a></nav>
+        <footer class="doc-footer">
+          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span>ModDB page (coming soon) &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a></span>
+        </footer>
+      </article>
+      
+  <aside class="doc-toc" aria-label="On This Page">
+    <p class="toc-title">On This Page</p>
+    <ul class="toc-list" id="toc-list"></ul>
+  </aside>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="" alt="">
+    <p class="lightbox-caption" id="lightbox-caption"></p>
+  </div>
+
+  <script src="assets/js/docs.js"></script>
+</body>
+</html>
