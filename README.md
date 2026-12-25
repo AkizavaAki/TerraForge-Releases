@@ -2,19 +2,20 @@
   <img src="docs/assets/img/TerraForge_VS_Public_Release_Logo.gif" alt="TerraForge VS animated logo, Public Release" width="240">
 </p>
 
-<h1 align="center">TerraForge VS (Beta 4)</h1>
+<h1 align="center">TerraForge VS (Beta 5)</h1>
 
 <p align="center">
-  <strong>0.2.0-beta.4 &middot; Offline Windows 3D World Engine, 1:1 GPU Path Tracer &amp; Voxel Studio for Vintage Story 1.22.7</strong>
+  <strong>0.2.0-beta.5 &middot; Offline Windows 3D World Engine, 1:1 GPU Path Tracer &amp; Voxel Studio for Vintage Story 1.22.7</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-0.2.0--beta.4%20(Beta%204)-0b0e12?style=flat-square&color=f59e0b" alt="Beta 4">
+  <img src="https://img.shields.io/badge/Version-0.2.0--beta.5%20(Beta%205)-0b0e12?style=flat-square&color=f59e0b" alt="Beta 5">
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%2064--bit-0b0e12?style=flat-square&logo=windows&logoColor=f59e0b" alt="Windows 10/11">
   <img src="https://img.shields.io/badge/Vintage%20Story-1.22.7%20(.NET%2010)-0b0e12?style=flat-square&color=22c55e" alt="Vintage Story 1.22.7">
   <img src="https://img.shields.io/badge/Privacy-Offline--First%20%7C%20Zero%20Telemetry-0b0e12?style=flat-square&color=38bdf8" alt="Offline First">
   <a href="https://discord.gg/V2hqqXfdXy"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
   <a href="https://www.youtube.com/@TerraForgeVS"><img src="https://img.shields.io/badge/YouTube-TerraForge%20VS-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+  <a href="https://ko-fi.com/terraforgevs"><img src="https://img.shields.io/badge/Ko--fi-Support%20TerraForge-0b0e12?style=flat-square&logo=kofi&logoColor=f59e0b" alt="Ko-fi"></a>
 </p>
 
 <p align="center">
@@ -22,6 +23,7 @@
   <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest"><strong>Download Public Free</strong></a> &middot;
   <a href="https://discord.gg/V2hqqXfdXy"><strong>Discord Server</strong></a> &middot;
   <a href="https://www.youtube.com/@TerraForgeVS"><strong>YouTube</strong></a> &middot;
+  <a href="https://ko-fi.com/terraforgevs"><strong>Ko-fi</strong></a> &middot;
   <a href="https://mods.vintagestory.at/terraforgevs"><strong>ModDB page</strong></a>
 </p>
 
@@ -43,6 +45,10 @@ Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and s
 | **Core Editor & Bundled Mods** | Included (`TerraForge_VS_Setup.exe`, `TerraForge_VS_Public_Bundle.zip`, `TerraForgeLoader.zip`, `TerraForgeHeight.zip`) | Included | Included |
 | **Official Signed Addons** | Free separate downloads (`Prospector.tfaddon`, `VoxelBridge.tfaddon`) | Included (separate downloads) | Included (separate downloads) |
 | **Open `.tfaddon` Resource Packs** | Included (zero code, no review) | Included | Included |
+| **Built-in model library** | 252 models, a quarter of every category | **All 1,008 models** | **All 1,008 models** |
+| **Terrain upscaling** | Up to 2x | **4x, and 8x on export** | **4x, and 8x on export** |
+| **Placed schematics** | Up to 25,000 in a world | **Up to 1,000,000** per map or Mega-World tile | **Up to 1,000,000** per map or Mega-World tile |
+| **3D Timelapse Studio** | Not included | **Available today** (Dev build only) | **Available today** (Dev build only) |
 | **Early Access (2 to 4 weeks early)** | After Early Access | **Available today** | **Available today** |
 | **AI / MCP Automation Bridge** (`--enable-mcp`, `127.0.0.1`, token, off by default) | Not included | **Available today** (Dev build only) | **Available today** (Dev build only) |
 | **Direct 1-on-1 support & custom tailored features or solutions from ArtosKron** | Not included | Not included | **Available today** |
@@ -51,27 +57,29 @@ Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and s
 | **Server Balance Auditor** | Not included | Planned, coming to Starter | Planned, coming to Starter |
 | **Team Co-Op** | Not included | Planned, coming to Starter | Planned, coming to Starter |
 
+Dev / Studio membership: **https://ko-fi.com/terraforgevs**. Importing your own schematics has no limit in any edition, and worlds that already hold more than 25,000 schematics still open, save and export completely in Public.
+
 ---
 
 ## Release Files
 
 | File | Size | Notes |
 | :--- | :--- | :--- |
-| `TerraForge_VS_Setup.exe` | 43.7 MB (45,830,029 bytes) | Per-user installer to `%LOCALAPPDATA%\TerraForge VS` (no admin rights; offers both mods ticked, detects `%APPDATA%\VintagestoryData\Mods` with Browse, creates empty `addons` folder). No paid certificate yet: SmartScreen may warn (`More info` -> `Run anyway`). |
-| `TerraForge_VS_Public_Bundle.zip` | 42.2 MB (44,212,558 bytes) | Portable fallback bundle |
-| `TerraForge VS.exe` | 62.2 MB (65,181,184 bytes) | Public Free desktop editor (no key, no registration) |
-| `TerraForge VS Dev.exe` | 62.4 MB (65,427,968 bytes) | Dev / Studio build (shown as `TerraForge.VS.Dev.exe` on GitHub Releases) |
+| `TerraForge_VS_Setup.exe` | 34.3 MB (35,950,245 bytes) | Per-user installer to `%LOCALAPPDATA%\TerraForge VS` (no admin rights; offers both mods ticked, detects `%APPDATA%\VintagestoryData\Mods` with Browse, creates empty `addons` folder). No paid certificate yet: SmartScreen may warn (`More info` -> `Run anyway`). |
+| `TerraForge_VS_Public_Bundle.zip` | 33.0 MB (34,622,984 bytes) | Portable fallback bundle |
+| `TerraForge VS.exe` | 53.8 MB (56,411,136 bytes) | Public Free desktop editor (no key, no registration) |
+| `TerraForge VS Dev.exe` | 71.9 MB (75,414,016 bytes) | Dev / Studio build (shown as `TerraForge.VS.Dev.exe` on GitHub Releases) |
 | `Prospector.tfaddon` | 4.8 MB (5,017,262 bytes) | Separate signed download (**not** inside setup or bundle) |
 | `VoxelBridge.tfaddon` | 150 KB (153,869 bytes) | Separate signed download (**not** inside setup or bundle) |
 | `TerraForgeLoader.zip` | 47 KB (48,476 bytes) | Server-side `.tfg` map loader mod |
 | `TerraForgeHeight.zip` | 10 KB (10,376 bytes) | Universal height mod (`terraforgeheight`, replaces `TerraForgeHeight1024.zip`) |
-| `approved_addons.json`, `latest.json`, `revoked.json`, `TerraForgeVS_0.2.0-beta.4_x64-setup.exe` (+ `.sig`) | Metadata / Updater | Used by the app and its built-in updater |
+| `approved_addons.json`, `latest.json`, `revoked.json`, `TerraForgeVS_0.2.0-beta.5_x64-setup.exe` (+ `.sig`) | Metadata / Updater | Used by the app and its built-in updater |
 
 **Verified highlights:**
 - 2048 Y works end-to-end from New Project through export/import to a real Vintage Story 1.22.7 server (above 1024 Y stays experimental, 32 GB+ RAM recommended).
 - Ultra 3D performance (RTX 3070, 1920x1032, 193,772 schematics, whole map in view): **162.7 FPS** (up from 8.6 FPS).
 - **Showcase World:** a finished 16k x 12k continent (12,288 x 16,384 blocks, 190,000+ trees, boulders and landmarks). Click **Download & Open** in the Project Hub (280 MB, 5.1 GB on disk).
-- 75 built-in models in 93 variants; up to 1,000,000 scattered schematics per map or Mega-World tile.
+- 1,008 built-in models in the library: 252 free in Public, all 1,008 in Dev / Studio.
 - Every window works at 1280x720. The MCP port stays closed unless the Dev build is started with `--enable-mcp`.
 
 ---
@@ -90,7 +98,7 @@ Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and s
 
 1. Download and run `TerraForge_VS_Setup.exe` (portable fallback: `TerraForge_VS_Public_Bundle.zip`). It installs `TerraForge VS.exe` to `%LOCALAPPDATA%\TerraForge VS` (no admin rights), creates an empty `addons` folder, and offers `TerraForgeLoader.zip` + `TerraForgeHeight.zip` (both ticked).
    - Windows SmartScreen note: click **More info** -> **Run anyway**.
-2. Open TerraForge VS, sculpt your world or build a graph in **Nodes**, stamp from the 75 built-in models, and click **Build & Export**. Your `.tfg` map writes directly to `ModConfig\terraforge\`.
+2. Open TerraForge VS, sculpt your world or build a graph in **Nodes**, stamp from the built-in library, and click **Build & Export**. Your `.tfg` map writes directly to `ModConfig\terraforge\`.
 3. Launch **Vintage Story 1.22.7**, create a **new Standard world** matching your map height, and play. Run `/tfg status` to verify or `/tfg bake` to pre-generate chunks.
 
 Full walkthrough: [Getting Started Docs](https://akizavaaki.github.io/TerraForge-Releases/getting-started.html)

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Getting Started | TerraForge VS Docs</title>
-  <meta name="description" content="Install TerraForge VS Beta 4 (0.2.0-beta.4) with TerraForge_VS_Setup.exe and launch your first .tfg world in Vintage Story 1.22.7.">
+  <meta name="description" content="Install TerraForge VS Beta 5 (0.2.0-beta.5) with TerraForge_VS_Setup.exe and launch your first .tfg world in Vintage Story 1.22.7.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="stylesheet" href="assets/css/docs.css">
 </head>
@@ -15,7 +15,7 @@
       <img src="assets/img/TerraForge_VS_Public_Release_Logo.gif" alt="TerraForge VS logo">
       <span>TerraForge VS Docs</span>
     </a>
-    <span class="version-badge">Beta 4</span>
+    <span class="version-badge">Beta 5</span>
     <div class="search-wrap">
       <div class="search-input-row">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -59,7 +59,7 @@
     <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
   </div>
   <div class="sidebar-footer">
-    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Version:</strong> 0.2.0-beta.5 (Beta 5)<br>
     <strong>Target Game:</strong> Vintage Story 1.22.7<br>
     <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
     <strong>Privacy:</strong> Offline-first, zero telemetry
@@ -103,16 +103,16 @@
       <tr><th>File</th><th>Size</th><th>Purpose</th></tr>
     </thead>
     <tbody>
-      <tr><td><code>TerraForge_VS_Setup.exe</code></td><td>43.7 MB (45,830,029 bytes)</td><td>Per-user Windows installer (no admin rights). Installs <code>TerraForge VS.exe</code>, creates an empty <code>addons</code> folder, and optionally installs both mods.</td></tr>
-      <tr><td><code>TerraForge_VS_Public_Bundle.zip</code></td><td>42.2 MB (44,212,558 bytes)</td><td>Portable fallback zip containing the Public app and mods without running an installer.</td></tr>
-      <tr><td><code>TerraForge VS.exe</code></td><td>62.2 MB (65,181,184 bytes)</td><td>Public Free desktop editor executable (no key, no registration).</td></tr>
-      <tr><td><code>TerraForge VS Dev.exe</code></td><td>62.4 MB (65,427,968 bytes)</td><td>Dev / Studio build (shown as <code>TerraForge.VS.Dev.exe</code> on GitHub Releases).</td></tr>
+      <tr><td><code>TerraForge_VS_Setup.exe</code></td><td>34.3 MB (35,950,245 bytes)</td><td>Per-user Windows installer (no admin rights). Installs <code>TerraForge VS.exe</code>, creates an empty <code>addons</code> folder, and optionally installs both mods.</td></tr>
+      <tr><td><code>TerraForge_VS_Public_Bundle.zip</code></td><td>33.0 MB (34,622,984 bytes)</td><td>Portable fallback zip containing the Public app and mods without running an installer.</td></tr>
+      <tr><td><code>TerraForge VS.exe</code></td><td>53.8 MB (56,411,136 bytes)</td><td>Public Free desktop editor executable (no key, no registration).</td></tr>
+      <tr><td><code>TerraForge VS Dev.exe</code></td><td>71.9 MB (75,414,016 bytes)</td><td>Dev / Studio build (shown as <code>TerraForge.VS.Dev.exe</code> on GitHub Releases).</td></tr>
       <tr><td><code>Prospector.tfaddon</code></td><td>4.8 MB (5,017,262 bytes)</td><td>Separate download. Signed official 1:1 GPU path tracer addon (NOT inside setup or bundle).</td></tr>
       <tr><td><code>VoxelBridge.tfaddon</code></td><td>150 KB (153,869 bytes)</td><td>Separate download. Signed official 3D-to-VS studio addon (NOT inside setup or bundle).</td></tr>
       <tr><td><code>TerraForgeLoader.zip</code></td><td>47 KB (48,476 bytes)</td><td>Server-side Vintage Story mod that streams <code>.tfg</code> maps into new worlds.</td></tr>
       <tr><td><code>TerraForgeHeight.zip</code></td><td>10 KB (10,376 bytes)</td><td>Universal mod (<code>terraforgeheight</code>) unlocking 256 to 2048 Y heights. Replaces old <code>TerraForgeHeight1024.zip</code>.</td></tr>
       <tr><td><code>approved_addons.json</code>, <code>latest.json</code>, <code>revoked.json</code></td><td>Metadata</td><td>Signed addon allowlist, update feed, and revoked key list used by the app and updater.</td></tr>
-      <tr><td><code>TerraForgeVS_0.2.0-beta.4_x64-setup.exe</code> (+ <code>.sig</code>)</td><td>Updater</td><td>Signed in-app updater package.</td></tr>
+      <tr><td><code>TerraForgeVS_0.2.0-beta.5_x64-setup.exe</code> (+ <code>.sig</code>)</td><td>Updater</td><td>Signed in-app updater package.</td></tr>
     </tbody>
   </table>
 </div>
@@ -133,7 +133,7 @@
   <li><strong>Open TerraForge VS &amp; Project Hub:</strong> On startup, choose <strong>New Project</strong> to create a blank map, procedural terrain, or Mega-World. Recent projects, duplicates, rotating autosaves, and crash recovery all live inside the Project Hub.</li>
   <li><strong>Check Vintage Story Asset Detection:</strong> TerraForge VS auto-detects your local Vintage Story install so 3D Ultra Mode renders real block textures and shapes without bundling any game files. If it is on another drive, pick the folder in <strong>Settings</strong>.</li>
   <li><strong>Or explore the Showcase World:</strong> The pinned card at the top of the Project Hub downloads a finished 16k x 12k continent (280 MB, 5.1 GB on disk), checks it and opens it. Click any other tile on the map to load that part of the world.</li>
-  <li><strong>Shape the Land:</strong> Sculpt in 2D or 3D, run procedural graphs in <strong>Nodes</strong>, carve rivers and roads with auto-bridges, dig caves with skylights, or stamp assets from the <strong>75 built-in models in 93 variants</strong> (up to 1,000,000 scattered schematics per map or Mega-World tile).</li>
+  <li><strong>Shape the Land:</strong> Sculpt in 2D or 3D, run procedural graphs in <strong>Nodes</strong>, carve rivers and roads with auto-bridges, dig caves with skylights, or stamp assets from the <strong>built-in library</strong> (252 models and up to 25,000 placed schematics in Public, 1,008 models and up to 1,000,000 in Dev / Studio).</li>
   <li><strong>Save Your Editable Project:</strong> Save as <code>.tfworld</code>. This lossless project file preserves your non-destructive sculpt delta, metadata layers, caves, rivers, planning markers, and undo state.</li>
   <li><strong>Export <code>.tfg</code>:</strong> Click <strong>Build &amp; Export</strong> in the top bar. TerraForge writes a compact streaming TFG2 <code>.tfg</code> file to <code>%APPDATA%\VintagestoryData\ModConfig\terraforge\</code>. Keep <strong>only one</strong> active <code>.tfg</code> file in that folder when starting a new world.</li>
   <li><strong>Create a New World in Vintage Story:</strong> Start Vintage Story 1.22.7, select <strong>Standard</strong> world type, set the matching world height (see <a href="world-height.html">World Height Guide</a> if taller than 512 Y), and click <strong>Create World</strong>.</li>
@@ -146,7 +146,7 @@
 
 <figure class="doc-figure">
   <img src="assets/img/ui_schematics_75.jpg" alt="TerraForge VS Schematic Library drawer open beside the 3D terrain viewport">
-  <figcaption>The Schematic Library sits right beside the viewport with pictures, biome/size filters, and 75 built-in props and landmarks ready to stamp or scatter.</figcaption>
+  <figcaption>The Schematic Library sits right beside the viewport with pictures, biome/size filters, and built-in models ready to stamp or scatter: 252 in Public, 1,008 in Dev / Studio.</figcaption>
 </figure>
 
 <h2 id="commands">Verify &amp; Pre-Generate Chunks</h2>
@@ -174,8 +174,8 @@
 
         <nav class="pager" aria-label="Pagination"><a class="pager-link" href="index.html"><span class="pager-label">Previous</span><strong>Home</strong></a><a class="pager-link pager-link--next" href="world-height.html"><span class="pager-label">Next</span><strong>World Height (256-2048 Y)</strong></a></nav>
         <footer class="doc-footer">
-          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
-          <span><a href="https://mods.vintagestory.at/terraforgevs" target="_blank" rel="noopener">ModDB page</a> &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://www.youtube.com/@TerraForgeVS" target="_blank" rel="noopener">YouTube</a></span>
+          <span>TerraForge VS 0.2.0-beta.5 (Beta 5) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span><a href="https://mods.vintagestory.at/terraforgevs" target="_blank" rel="noopener">ModDB page</a> &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://www.youtube.com/@TerraForgeVS" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://ko-fi.com/terraforgevs" target="_blank" rel="noopener">Ko-fi</a></span>
         </footer>
       </article>
       

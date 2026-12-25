@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Home | TerraForge VS Docs</title>
-  <meta name="description" content="Official documentation for TerraForge VS 0.2.0-beta.4 (Beta 4), the offline Windows 3D world generator, GPU path tracer, and voxel studio for Vintage Story 1.22.7.">
+  <meta name="description" content="Official documentation for TerraForge VS 0.2.0-beta.5 (Beta 5), the offline Windows 3D world generator, GPU path tracer, and voxel studio for Vintage Story 1.22.7.">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="stylesheet" href="assets/css/docs.css">
 </head>
@@ -15,7 +15,7 @@
       <img src="assets/img/TerraForge_VS_Public_Release_Logo.gif" alt="TerraForge VS logo">
       <span>TerraForge VS Docs</span>
     </a>
-    <span class="version-badge">Beta 4</span>
+    <span class="version-badge">Beta 5</span>
     <div class="search-wrap">
       <div class="search-input-row">
         <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -59,7 +59,7 @@
     <a class="nav-link" href="dev-studio.html"><span>Dev / Studio Branch</span><span class="nav-dot" style="background:#fbbf24"></span></a>
   </div>
   <div class="sidebar-footer">
-    <strong>Version:</strong> 0.2.0-beta.4 (Beta 4)<br>
+    <strong>Version:</strong> 0.2.0-beta.5 (Beta 5)<br>
     <strong>Target Game:</strong> Vintage Story 1.22.7<br>
     <strong>Platform:</strong> Windows 10/11 (64-bit)<br>
     <strong>Privacy:</strong> Offline-first, zero telemetry
@@ -77,7 +77,7 @@
   <div class="hero-inner">
     <div class="hero-brand-row">
       <img class="hero-logo" src="assets/img/TerraForge_VS_Public_Release_Logo.gif" alt="TerraForge VS logo">
-      <span class="hero-kicker">Beta 4 (0.2.0-beta.4) &middot; Vintage Story 1.22.7</span>
+      <span class="hero-kicker">Beta 5 (0.2.0-beta.5) &middot; Vintage Story 1.22.7</span>
     </div>
     <h1>TerraForge VS</h1>
     <p>Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and skylight caves, convert 3D models into chiseled blocks, and render 1:1 GPU path-traced vistas before you step in game.</p>
@@ -85,12 +85,13 @@
       <a class="btn btn--primary" href="getting-started.html">Get Started</a>
       <a class="btn" href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download Public Free</a>
       <a class="btn" href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Join Discord</a>
+      <a class="btn" href="https://ko-fi.com/terraforgevs" target="_blank" rel="noopener">Support on Ko-fi</a>
     </div>
   </div>
 </section>
 
 <h2 id="public-vs-dev">Public Free vs. Dev / Studio Early Access</h2>
-<p>TerraForge VS keeps its core editor and official signed addons free forever. Optional Dev / Studio tiers on Ko-fi and Patreon support ongoing solo development.</p>
+<p>TerraForge VS keeps its core editor and official signed addons free forever. Optional Dev / Studio tiers on <a href="https://ko-fi.com/terraforgevs" target="_blank" rel="noopener">Ko-fi</a> support ongoing solo development.</p>
 
 <div class="grid-3">
   <div class="card card--public">
@@ -101,7 +102,8 @@
       <li>Full core editor (<code>TerraForge VS.exe</code>) + <code>TerraForgeLoader.zip</code> + <code>TerraForgeHeight.zip</code></li>
       <li>2D/3D sculpting, Erosion, Glaciers, Caves, Roads &amp; Auto-Bridges, Node Graph</li>
       <li>Showcase World: a finished 16k x 12k continent, one click away in the Project Hub (280 MB download)</li>
-      <li>75 built-in models in 93 variants; up to 1,000,000 scattered schematics per map or Mega-World tile</li>
+      <li>252 of the 1,008 built-in models, a quarter of every category; your own schematics have no limit</li>
+      <li>Terrain upscaling up to 2x and up to 25,000 placed schematics; bigger worlds still open, save and export completely</li>
       <li>Ultra 3D performance (RTX 3070, 1920x1032, 193,772 schematics, whole map in view): <strong>over 150 FPS</strong> (up from 8.6 FPS)</li>
       <li>Official signed addons (separate downloads): <code>Prospector.tfaddon</code> &amp; <code>VoxelBridge.tfaddon</code></li>
     </ul>
@@ -112,6 +114,9 @@
     <p>Key bound to one PC (<code>TF-REQ-...</code>). Early closed-beta testers get free lifetime <strong>OG / Founder</strong> keys.</p>
     <ul>
       <li><strong>Available today:</strong> Early Access builds (2 to 4 weeks early)</li>
+      <li><strong>Available today:</strong> all 1,008 built-in models</li>
+      <li><strong>Available today:</strong> 3D Timelapse Studio</li>
+      <li><strong>Available today:</strong> 4x terrain upscaling (8x on export) and up to 1,000,000 placed schematics per map or Mega-World tile</li>
       <li><strong>Available today:</strong> AI / MCP Automation Bridge (Dev build only, port closed unless started with <code>--enable-mcp</code>)</li>
       <li><strong>Planned, coming to Starter:</strong> Interactive Web Atlas Exporter</li>
       <li><strong>Planned, coming to Starter:</strong> Batch Render Queue &amp; Headless CLI</li>
@@ -140,7 +145,7 @@
   <div class="card">
     <span class="step-num">2</span>
     <h3>Build &amp; Export <code>.tfg</code></h3>
-    <p>Sculpt terrain, draw rivers, place models from the 75-item library, and click <strong>Build &amp; Export</strong>. Your map writes to <code>ModConfig\terraforge\</code> automatically.</p>
+    <p>Sculpt terrain, draw rivers, place models from the built-in library, and click <strong>Build &amp; Export</strong>. Your map writes to <code>ModConfig\terraforge\</code> automatically.</p>
   </div>
   <div class="card">
     <span class="step-num">3</span>
@@ -250,8 +255,8 @@
 
         <nav class="pager" aria-label="Pagination"><div></div><a class="pager-link pager-link--next" href="getting-started.html"><span class="pager-label">Next</span><strong>Getting Started</strong></a></nav>
         <footer class="doc-footer">
-          <span>TerraForge VS 0.2.0-beta.4 (Beta 4) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
-          <span><a href="https://mods.vintagestory.at/terraforgevs" target="_blank" rel="noopener">ModDB page</a> &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://www.youtube.com/@TerraForgeVS" target="_blank" rel="noopener">YouTube</a></span>
+          <span>TerraForge VS 0.2.0-beta.5 (Beta 5) Documentation. Independent tool for Vintage Story 1.22.7. Zero game assets bundled.</span>
+          <span><a href="https://mods.vintagestory.at/terraforgevs" target="_blank" rel="noopener">ModDB page</a> &middot; <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest" target="_blank" rel="noopener">Download (GitHub Releases)</a> &middot; <a href="https://discord.gg/V2hqqXfdXy" target="_blank" rel="noopener">Discord</a> &middot; <a href="https://www.youtube.com/@TerraForgeVS" target="_blank" rel="noopener">YouTube</a> &middot; <a href="https://ko-fi.com/terraforgevs" target="_blank" rel="noopener">Ko-fi</a></span>
         </footer>
       </article>
       
