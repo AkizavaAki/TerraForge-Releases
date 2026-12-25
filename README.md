@@ -14,13 +14,15 @@
   <img src="https://img.shields.io/badge/Vintage%20Story-1.22.7%20(.NET%2010)-0b0e12?style=flat-square&color=22c55e" alt="Vintage Story 1.22.7">
   <img src="https://img.shields.io/badge/Privacy-Offline--First%20%7C%20Zero%20Telemetry-0b0e12?style=flat-square&color=38bdf8" alt="Offline First">
   <a href="https://discord.gg/V2hqqXfdXy"><img src="https://img.shields.io/badge/Discord-Join%20Community-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://www.youtube.com/@TerraForgeVS"><img src="https://img.shields.io/badge/YouTube-TerraForge%20VS-ff0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
 </p>
 
 <p align="center">
   <a href="https://akizavaaki.github.io/TerraForge-Releases/"><strong>Documentation</strong></a> &middot;
   <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest"><strong>Download Public Free</strong></a> &middot;
   <a href="https://discord.gg/V2hqqXfdXy"><strong>Discord Server</strong></a> &middot;
-  [ModDB page](https://mods.vintagestory.at/terraforgevs)
+  <a href="https://www.youtube.com/@TerraForgeVS"><strong>YouTube</strong></a> &middot;
+  <a href="https://mods.vintagestory.at/terraforgevs"><strong>ModDB page</strong></a>
 </p>
 
 ---
