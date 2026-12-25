@@ -80,7 +80,7 @@ Dev / Studio membership: **https://ko-fi.com/terraforgevs**. Importing your own 
 - Ultra 3D performance (RTX 3070, 1920x1032, 193,772 schematics, whole map in view): **162.7 FPS** (up from 8.6 FPS).
 - **Showcase World:** a finished 16k x 12k continent (12,288 x 16,384 blocks, 190,000+ trees, boulders and landmarks). Click **Download & Open** in the Project Hub (280 MB, 5.1 GB on disk).
 - 1,008 built-in models in the library: 252 free in Public, all 1,008 in Dev / Studio.
-- Every window works at 1280x720. The MCP port stays closed unless the Dev build is started with `--enable-mcp`.
+- Every window works at 1280x720. The MCP port stays closed unless the Dev build is started with `--enable-mcp`. To connect Claude or another AI tool, use [TerraForge_MCP_Bridge.zip](https://github.com/AkizavaAki/TerraForge-Releases/releases/latest/download/TerraForge_MCP_Bridge.zip).
 
 ---
 
