@@ -55,10 +55,10 @@ Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and s
 
 | File | Size | Notes |
 | :--- | :--- | :--- |
-| `TerraForge_VS_Setup.exe` | 43.6 MB (45,700,706 bytes) | Per-user installer to `%LOCALAPPDATA%\TerraForge VS` (no admin rights; offers both mods ticked, detects `%APPDATA%\VintagestoryData\Mods` with Browse, creates empty `addons` folder). No paid certificate yet: SmartScreen may warn (`More info` -> `Run anyway`). |
-| `TerraForge_VS_Public_Bundle.zip` | 42.0 MB (44,061,791 bytes) | Portable fallback bundle |
-| `TerraForge VS.exe` | 61.8 MB (64,812,544 bytes) | Public Free desktop editor (no key, no registration) |
-| `TerraForge VS Dev.exe` | 62.0 MB (65,060,864 bytes) | Dev / Studio build (shown as `TerraForge.VS.Dev.exe` on GitHub Releases) |
+| `TerraForge_VS_Setup.exe` | 43.7 MB (45,830,029 bytes) | Per-user installer to `%LOCALAPPDATA%\TerraForge VS` (no admin rights; offers both mods ticked, detects `%APPDATA%\VintagestoryData\Mods` with Browse, creates empty `addons` folder). No paid certificate yet: SmartScreen may warn (`More info` -> `Run anyway`). |
+| `TerraForge_VS_Public_Bundle.zip` | 42.2 MB (44,212,558 bytes) | Portable fallback bundle |
+| `TerraForge VS.exe` | 62.2 MB (65,181,184 bytes) | Public Free desktop editor (no key, no registration) |
+| `TerraForge VS Dev.exe` | 62.4 MB (65,427,968 bytes) | Dev / Studio build (shown as `TerraForge.VS.Dev.exe` on GitHub Releases) |
 | `Prospector.tfaddon` | 4.8 MB (5,017,262 bytes) | Separate signed download (**not** inside setup or bundle) |
 | `VoxelBridge.tfaddon` | 150 KB (153,869 bytes) | Separate signed download (**not** inside setup or bundle) |
 | `TerraForgeLoader.zip` | 47 KB (48,476 bytes) | Server-side `.tfg` map loader mod |
@@ -68,6 +68,7 @@ Sculpt entire Vintage Story continents in 2D and 3D, carve downhill rivers and s
 **Verified highlights:**
 - 2048 Y works end-to-end from New Project through export/import to a real Vintage Story 1.22.7 server (above 1024 Y stays experimental, 32 GB+ RAM recommended).
 - Ultra 3D performance (RTX 3070, 1920x1032, 193,772 schematics, whole map in view): **162.7 FPS** (up from 8.6 FPS).
+- **Showcase World:** a finished 16k x 12k continent (12,288 x 16,384 blocks, 190,000+ trees, boulders and landmarks). Click **Download & Open** in the Project Hub (280 MB, 5.1 GB on disk).
 - 75 built-in models in 93 variants; up to 1,000,000 scattered schematics per map or Mega-World tile.
 - Every window works at 1280x720. The MCP port stays closed unless the Dev build is started with `--enable-mcp`.
 
