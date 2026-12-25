@@ -135,9 +135,10 @@ code, pre {
 }
 
 .brand img {
-  width: 30px;
-  height: 30px;
+  width: 40px;
+  height: 40px;
   display: block;
+  border-radius: 8px;
 }
 
 .version-badge {
@@ -610,8 +611,9 @@ code, pre {
 }
 
 .hero-logo {
-  width: 56px;
-  height: 56px;
+  width: 168px;
+  height: 168px;
+  border-radius: 16px;
   filter: drop-shadow(0 8px 20px rgba(0, 0, 0, 0.65));
 }
 
@@ -1344,4 +1346,16 @@ tr:last-child td {
   border-top: 1px solid var(--border-soft);
   font-size: 13px;
   color: var(--text-secondary);
+}
+
+@media (max-width: 720px) {
+  .brand img {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero-brand-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
 }

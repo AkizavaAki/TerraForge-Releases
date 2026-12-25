@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/img/logo.png" alt="TerraForge VS Logo" width="140">
+  <img src="docs/assets/img/TerraForge_VS_Public_Release_Logo.gif" alt="TerraForge VS animated logo, Public Release" width="240">
 </p>
 
 <h1 align="center">TerraForge VS (Beta 4)</h1>
