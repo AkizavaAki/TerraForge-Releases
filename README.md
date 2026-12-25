@@ -20,7 +20,7 @@
   <a href="https://akizavaaki.github.io/TerraForge-Releases/"><strong>Documentation</strong></a> &middot;
   <a href="https://github.com/AkizavaAki/TerraForge-Releases/releases/latest"><strong>Download Public Free</strong></a> &middot;
   <a href="https://discord.gg/V2hqqXfdXy"><strong>Discord Server</strong></a> &middot;
-  ModDB page (coming soon)
+  [ModDB page](https://mods.vintagestory.at/terraforgevs)
 </p>
 
 ---
